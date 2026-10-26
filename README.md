@@ -17,7 +17,7 @@
 
  🌤️
 
- 𔓕 primary interests are lego monkie kid(lego in general), homestuck, jttw, technoblade
+ 𔓕 primary interests are lego monkie kid(lego in general), fmab(my fav oat), homestuck, jttw, technoblade
 
  𔓕 others include sae itoshi, kny, jjk, nanbaka, danganronpa, hxh, jjba, etc. bluelock i guess.
 

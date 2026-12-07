@@ -9,7 +9,7 @@
  
    🌥️
 <h4 align="center">
-𔓕 19yr old ( -16 iwc )
+𔓕 19yr old lesbian ( -16 iwc )
  
 𔓕 always feel free to int or c+h
 
